@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://fazilaliprofile.github.io/portfolio/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image><image:loc>https://fazilaliprofile.github.io/portfolio/assets/fazil-ali.jpg</image:loc></image:image>
+    <image:image><image:loc>https://fazilaliprofile.github.io/portfolio/assets/og-image.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://fazilaliprofile.github.io/portfolio/Fazil_Ali_Resume.pdf</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+</urlset>
